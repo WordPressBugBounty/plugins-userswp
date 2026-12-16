@@ -4,7 +4,7 @@ Donate link: https://www.ko-fi.com/stiofan
 Tags: login form, registration, registration form, user profile, user registration, members, membership
 Requires at least: 6.1
 Tested up to: 7.2
-Stable tag: 1.2.86
+Stable tag: 1.2.87
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -160,6 +160,9 @@ Yes, you can customize it with Elementor, but also with Gutenberg, Divi, Beaver 
 6. Edit Account Form.
 
 == Changelog ==
+
+= 1.2.87 - 2026-12-15 =
+* WP 2FA login form could skip the code check for some 2FA methods, such as passkeys, reported by Aaron - WellKnown - FIXED/SECURITY
 
 = 1.2.86 - 2026-12-09 =
 * Search keyword was escaped twice in the search form - FIXED
